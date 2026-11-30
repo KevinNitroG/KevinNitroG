@@ -306,44 +306,44 @@
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-Markdown                 12 hrs 34 mins      ██████████░░░░░░░░░░░░░░░   40.58 % 
-YAML                     9 hrs 9 mins        ███████░░░░░░░░░░░░░░░░░░   29.55 % 
-TypeScript               2 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
-JSON                     1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
-Bash                     1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
+Markdown                 9 hrs 50 mins       ██████████░░░░░░░░░░░░░░░   39.88 % 
+YAML                     8 hrs 4 mins        ████████░░░░░░░░░░░░░░░░░   32.72 % 
+TypeScript               1 hr 39 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.74 % 
+JSON                     1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.57 % 
+Bash                     40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
 
 🔥 Editors: 
-Opencode Cli             11 hrs 48 mins      ██████████░░░░░░░░░░░░░░░   38.14 % 
-Neovim                   10 hrs 29 mins      ████████░░░░░░░░░░░░░░░░░   33.88 % 
-Obsidian                 4 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.53 % 
-OpenCode                 2 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
-Claude Code              1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
+Neovim                   9 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   37.79 % 
+Opencode Cli             7 hrs 11 mins       ███████░░░░░░░░░░░░░░░░░░   29.15 % 
+Obsidian                 4 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   19.51 % 
+OpenCode                 1 hr 59 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.08 % 
+Claude Code              1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
 
 🐱‍💻 Projects: 
-notopia                  15 hrs 7 mins       ████████████░░░░░░░░░░░░░   48.85 % 
-note                     4 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.53 % 
-homelab                  3 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-terraform-aws-intern-proj2 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-SE347-R12                1 hr 59 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
+notopia                  9 hrs 10 mins       █████████░░░░░░░░░░░░░░░░   37.22 % 
+note                     4 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   19.51 % 
+homelab                  3 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
+terraform-aws-intern-proj2 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.24 % 
+SE347-R12                1 hr 59 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
 
 💻 Operating System: 
-Linux                    21 hrs 16 mins      █████████████████░░░░░░░░   68.69 % 
-WSL                      4 hrs 53 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
-Windows                  4 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.53 % 
+Linux                    14 hrs 58 mins      ███████████████░░░░░░░░░░   60.69 % 
+WSL                      4 hrs 53 mins       █████░░░░░░░░░░░░░░░░░░░░   19.81 % 
+Windows                  4 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   19.51 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 7 mins (55.27%)
+⏱ AI Coding Time: 11 hrs 42 mins (47.49%)
 
-✍️ 1,706 lines written by AI, 2,242 lines written by hand (43.21% AI-written)
+✍️ 1,706 lines written by AI, 1,568 lines written by hand (52.11% AI-written)
 
-🔤 8,655,513 Input Tokens, 717,349 Output Tokens
+🔤 5,269,143 Input Tokens, 483,815 Output Tokens
 
-💵 $295.62 Estimated AI Cost This Week
+💵 $290.76 Estimated AI Cost This Week
 
-🧠 93 AI Sessions, 468 AI Prompts
+🧠 51 AI Sessions, 279 AI Prompts
 
 Opus                     1,770 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -351,10 +351,10 @@ DeepSeek                 0 lines             ░░░░░░░░░░░�
 MiMo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 43.21% of written lines came from AI
-📄 Detailed Prompter — average 1,087 characters per prompt
+⚖️ Balanced with AI — 52.11% of written lines came from AI
+📝 Concise Prompter — average 431 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 59.13% of changed lines were hand-edited
+🚀 High AI Trust — 49.79% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -370,7 +370,7 @@ Vim Script               2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on Sunday, 29/11/26 at 04:38 PM UTC
+ Last Updated on Monday, 30/11/26 at 01:42 AM UTC
 <!--END_SECTION:waka-->
 
 <hr>

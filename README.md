@@ -306,69 +306,69 @@
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-Markdown                 8 hrs 18 mins       ██████████░░░░░░░░░░░░░░░   38.61 % 
-YAML                     6 hrs 31 mins       ████████░░░░░░░░░░░░░░░░░   30.30 % 
-TypeScript               2 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.09 % 
-JSON                     2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
-JavaScript               35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.76 % 
+Markdown                 5 hrs 59 mins       ████████░░░░░░░░░░░░░░░░░   32.90 % 
+YAML                     5 hrs 58 mins       ████████░░░░░░░░░░░░░░░░░   32.79 % 
+TypeScript               2 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
+JSON                     1 hr 36 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 % 
+JavaScript               35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
 
 🔥 Editors: 
-Opencode Cli             8 hrs 22 mins       ██████████░░░░░░░░░░░░░░░   38.88 % 
-Neovim                   7 hrs 56 mins       █████████░░░░░░░░░░░░░░░░   36.89 % 
-Obsidian                 3 hrs 54 mins       █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
-OpenCode                 1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
+Opencode Cli             7 hrs 51 mins       ███████████░░░░░░░░░░░░░░   43.18 % 
+Neovim                   7 hrs 33 mins       ██████████░░░░░░░░░░░░░░░   41.54 % 
+Obsidian                 1 hr 35 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
+OpenCode                 1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
 
 🐱‍💻 Projects: 
-notopia                  10 hrs 32 mins      ████████████░░░░░░░░░░░░░   48.96 % 
-note                     3 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
-homelab                  3 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.58 % 
-SE347-R12                1 hr 59 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.22 % 
-chezmoi                  38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.98 % 
+notopia                  9 hrs 32 mins       █████████████░░░░░░░░░░░░   52.40 % 
+homelab                  3 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
+SE347-R12                1 hr 59 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.90 % 
+note                     1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
+chezmoi                  38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
 
 💻 Operating System: 
-Linux                    17 hrs 26 mins      ████████████████████░░░░░   81.05 % 
-Windows                  3 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
-WSL                      37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.92 % 
+Linux                    16 hrs 26 mins      ███████████████████████░░   90.34 % 
+Windows                  1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
+WSL                      37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 9 mins (51.83%)
+⏱ AI Coding Time: 10 hrs 28 mins (57.55%)
 
-✍️ 151 lines written by AI, 624 lines written by hand (19.48% AI-written)
+✍️ 151 lines written by AI, 575 lines written by hand (20.8% AI-written)
 
-🔤 6,723,042 Input Tokens, 507,205 Output Tokens
+🔤 6,292,810 Input Tokens, 493,522 Output Tokens
 
-💵 $29.02 Estimated AI Cost This Week
+💵 $28.13 Estimated AI Cost This Week
 
-🧠 48 AI Sessions, 281 AI Prompts
+🧠 47 AI Sessions, 261 AI Prompts
 
 MiMo                     151 lines           █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 19.48% of written lines came from AI
-📝 Concise Prompter — average 218 characters per prompt
+🧑‍💻 Mostly Hands-On — 20.8% of written lines came from AI
+📝 Concise Prompter — average 220 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 83.68% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 82.34% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               29 repos            ██████░░░░░░░░░░░░░░░░░░░   24.37 % 
-JavaScript               9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
-HTML                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
-HCL                      2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
-Vim Script               2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
+TypeScript               27 repos            ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
+JavaScript               9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
+HTML                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
+HCL                      2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
+Vim Script               2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
 ```
 
 
 
 
- Last Updated on Thursday, 03/12/26 at 09:38 AM UTC
+ Last Updated on Friday, 04/12/26 at 10:02 AM UTC
 <!--END_SECTION:waka-->
 
 <hr>

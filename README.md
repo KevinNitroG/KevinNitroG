@@ -306,51 +306,22 @@
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-YAML                     3 hrs 21 mins       ███████████░░░░░░░░░░░░░░   43.56 % 
-Markdown                 2 hrs 14 mins       ███████░░░░░░░░░░░░░░░░░░   29.15 % 
-JSON                     45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.73 % 
-TypeScript               36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
-JavaScript               28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.09 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Opencode Cli             4 hrs               █████████████░░░░░░░░░░░░   52.02 % 
-Neovim                   2 hrs 55 mins       █████████░░░░░░░░░░░░░░░░   37.99 % 
-Obsidian                 27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
-OpenCode                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-notopia                  6 hrs 24 mins       █████████████████████░░░░   83.12 % 
-homelab                  29 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
-obsidian-note            27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
-se122-slide              15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 % 
-Unknown Project          4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    7 hrs 42 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 18 mins (68.89%)
-
-✍️ 0 lines written by AI, 157 lines written by hand (0.0% AI-written)
-
-🔤 3,122,829 Input Tokens, 281,352 Output Tokens
-
-💵 $15.87 Estimated AI Cost This Week
-
-🧠 21 AI Sessions, 127 AI Prompts
-
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-MiMo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 255 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -366,7 +337,7 @@ Vim Script               2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on Tuesday, 08/12/26 at 07:54 PM UTC
+ Last Updated on Wednesday, 09/12/26 at 04:27 AM UTC
 <!--END_SECTION:waka-->
 
 <hr>

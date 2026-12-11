@@ -327,17 +327,17 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               27 repos            ██████░░░░░░░░░░░░░░░░░░░   23.28 % 
+TypeScript               26 repos            ██████░░░░░░░░░░░░░░░░░░░   22.41 % 
 JavaScript               9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 % 
 HTML                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.59 % 
+Astro                    2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
 HCL                      2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
-Vim Script               2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
 ```
 
 
 
 
- Last Updated on Wednesday, 09/12/26 at 10:57 PM UTC
+ Last Updated on Friday, 11/12/26 at 12:53 AM UTC
 <!--END_SECTION:waka-->
 
 <hr>

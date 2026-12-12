@@ -306,16 +306,17 @@
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Markdown                 5 mins              █████████████████████░░░░   85.02 % 
+Lua                      1 min               ████░░░░░░░░░░░░░░░░░░░░░   14.98 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Neovim                   6 mins              █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+nvim                     6 mins              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Linux                    6 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -337,7 +338,7 @@ HCL                      2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on Friday, 11/12/26 at 12:53 AM UTC
+ Last Updated on Saturday, 12/12/26 at 12:59 AM UTC
 <!--END_SECTION:waka-->
 
 <hr>

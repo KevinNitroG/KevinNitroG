@@ -298,7 +298,7 @@
 <!-- WakaTime Readme Stats: https://github.com/anmol098/waka-readme-stats -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-240%20hrs%203%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-243%20hrs%2029%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -306,49 +306,49 @@
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-YAML                     1 hr 13 mins        ██████████░░░░░░░░░░░░░░░   41.30 % 
-Markdown                 1 hr 9 mins         ██████████░░░░░░░░░░░░░░░   38.57 % 
-Other                    31 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.64 % 
-conf                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
-Lua                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+YAML                     4 hrs 5 mins        ███████████████░░░░░░░░░░   58.73 % 
+Markdown                 2 hrs 16 mins       ████████░░░░░░░░░░░░░░░░░   32.65 % 
+Other                    31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.55 % 
+conf                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
+Lua                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 
 🔥 Editors: 
-Neovim                   1 hr 28 mins        ████████████░░░░░░░░░░░░░   49.40 % 
-Opencode Cli             1 hr 8 mins         ██████████░░░░░░░░░░░░░░░   38.07 % 
-OpenCode                 20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.28 % 
-Obsidian                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+Opencode Cli             3 hrs 27 mins       ████████████░░░░░░░░░░░░░   49.49 % 
+Neovim                   2 hrs 26 mins       █████████░░░░░░░░░░░░░░░░   35.09 % 
+OpenCode                 56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
+Obsidian                 8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
 
 🐱‍💻 Projects: 
-homelab                  2 hrs 19 mins       ███████████████████░░░░░░   77.86 % 
-kh-homelab               26 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
-nvim                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
-Unknown Project          4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
-obsidian-note            2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+homelab                  6 hrs 12 mins       ██████████████████████░░░   89.10 % 
+kh-homelab               26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
+obsidian-note            8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
+nvim                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.62 % 
+Unknown Project          4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
 
 💻 Operating System: 
-Linux                    2 hrs 59 mins       █████████████████████████   100.00 % 
+Linux                    6 hrs 58 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 28 mins (82.66%)
+⏱ AI Coding Time: 5 hrs 53 mins (84.58%)
 
-✍️ 0 lines written by AI, 31 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 145 lines written by hand (0.0% AI-written)
 
-🔤 1,029,922 Input Tokens, 195,567 Output Tokens
+🔤 2,476,458 Input Tokens, 361,817 Output Tokens
 
-💵 $93.59 Estimated AI Cost This Week
+💵 $141.08 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 53 AI Prompts
+🧠 32 AI Sessions, 142 AI Prompts
 
 Tencent Hy               0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 272 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📝 Concise Prompter — average 216 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -365,7 +365,7 @@ HCL                      2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on Saturday, 12/12/26 at 11:31 PM UTC
+ Last Updated on Sunday, 13/12/26 at 11:20 PM UTC
 <!--END_SECTION:waka-->
 
 <hr>

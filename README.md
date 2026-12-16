@@ -298,7 +298,7 @@
 <!-- WakaTime Readme Stats: https://github.com/anmol098/waka-readme-stats -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-246%20hrs%2033%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-247%20hrs%2052%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -356,17 +356,17 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               25 repos            ██████░░░░░░░░░░░░░░░░░░░   22.12 % 
-JavaScript               9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.96 % 
-HTML                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
-Astro                    2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
-HCL                      2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+TypeScript               25 repos            ██████░░░░░░░░░░░░░░░░░░░   22.52 % 
+JavaScript               9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.11 % 
+HTML                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+Astro                    2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+HCL                      2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
 ```
 
 
 
 
- Last Updated on Wednesday, 16/12/26 at 03:20 AM UTC
+ Last Updated on Wednesday, 16/12/26 at 06:32 PM UTC
 <!--END_SECTION:waka-->
 
 <hr>

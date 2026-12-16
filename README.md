@@ -298,7 +298,7 @@
 <!-- WakaTime Readme Stats: https://github.com/anmol098/waka-readme-stats -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-246%20hrs%2024%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-246%20hrs%2033%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -306,41 +306,41 @@
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-YAML                     5 hrs 52 mins       ██████████████░░░░░░░░░░░   56.82 % 
-Markdown                 3 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   31.18 % 
-Other                    35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
-INI                      13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
-Makefile                 7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
+YAML                     5 hrs 52 mins       █████████████░░░░░░░░░░░░   53.98 % 
+Markdown                 3 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   32.31 % 
+Other                    44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
+INI                      13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+Makefile                 7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
 
 🔥 Editors: 
-Opencode Cli             4 hrs 40 mins       ███████████░░░░░░░░░░░░░░   45.19 % 
-Neovim                   4 hrs 9 mins        ██████████░░░░░░░░░░░░░░░   40.19 % 
-OpenCode                 1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
-Obsidian                 8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
+Opencode Cli             4 hrs 45 mins       ███████████░░░░░░░░░░░░░░   43.70 % 
+Neovim                   4 hrs 34 mins       ███████████░░░░░░░░░░░░░░   42.01 % 
+OpenCode                 1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.03 % 
+Obsidian                 8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
 
 🐱‍💻 Projects: 
-homelab                  9 hrs 4 mins        ██████████████████████░░░   87.81 % 
-kh-homelab               28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
-obsidian-note            8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
-mastercookvn             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
-notopia-report           7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
+homelab                  9 hrs 4 mins        █████████████████████░░░░   83.39 % 
+kh-homelab               28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
+Unknown Project          22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
+nckh-ba                  8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
+mastercookvn             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
 
 💻 Operating System: 
-Linux                    10 hrs 19 mins      █████████████████████████   100.00 % 
+Linux                    10 hrs 52 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 48 mins (85.3%)
+⏱ AI Coding Time: 8 hrs 57 mins (82.36%)
 
-✍️ 0 lines written by AI, 311 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 563 lines written by hand (0.0% AI-written)
 
-🔤 3,727,556 Input Tokens, 628,191 Output Tokens
+🔤 3,793,620 Input Tokens, 635,159 Output Tokens
 
-💵 $150.46 Estimated AI Cost This Week
+💵 $150.60 Estimated AI Cost This Week
 
-🧠 54 AI Sessions, 235 AI Prompts
+🧠 58 AI Sessions, 242 AI Prompts
 
 Tencent Hy               0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -348,7 +348,7 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 229 characters per prompt
+📝 Concise Prompter — average 230 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -356,17 +356,17 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               26 repos            ██████░░░░░░░░░░░░░░░░░░░   22.61 % 
-JavaScript               9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 % 
-HTML                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
-Astro                    2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
-HCL                      2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
+TypeScript               25 repos            ██████░░░░░░░░░░░░░░░░░░░   22.12 % 
+JavaScript               9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.96 % 
+HTML                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
+Astro                    2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+HCL                      2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
 ```
 
 
 
 
- Last Updated on Tuesday, 15/12/26 at 04:16 AM UTC
+ Last Updated on Wednesday, 16/12/26 at 03:20 AM UTC
 <!--END_SECTION:waka-->
 
 <hr>

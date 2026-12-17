@@ -306,51 +306,53 @@
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-YAML                     5 hrs 52 mins       █████████████░░░░░░░░░░░░   53.98 % 
-Markdown                 3 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   32.31 % 
-Other                    44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
-INI                      13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
-Makefile                 7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
+YAML                     8 hrs 16 mins       ███████████░░░░░░░░░░░░░░   43.36 % 
+Markdown                 5 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   27.85 % 
+Bash                     1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
+Other                    48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
+Typst                    41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
 
 🔥 Editors: 
-Opencode Cli             4 hrs 45 mins       ███████████░░░░░░░░░░░░░░   43.70 % 
-Neovim                   4 hrs 34 mins       ███████████░░░░░░░░░░░░░░   42.01 % 
-OpenCode                 1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.03 % 
-Obsidian                 8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+Neovim                   11 hrs 30 mins      ███████████████░░░░░░░░░░   60.32 % 
+Opencode Cli             5 hrs 35 mins       ███████░░░░░░░░░░░░░░░░░░   29.35 % 
+OpenCode                 1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.61 % 
+Obsidian                 31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
 
 🐱‍💻 Projects: 
-homelab                  9 hrs 4 mins        █████████████████████░░░░   83.39 % 
-kh-homelab               28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
-Unknown Project          22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
-nckh-ba                  8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
-mastercookvn             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
+homelab                  9 hrs 4 mins        ████████████░░░░░░░░░░░░░   47.52 % 
+Deployment-main          2 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
+dcmp-terraform           1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
+mastercookvn             57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
+Unknown Project          41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.65 % 
 
 💻 Operating System: 
-Linux                    10 hrs 52 mins      █████████████████████████   100.00 % 
+Linux                    11 hrs 57 mins      ████████████████░░░░░░░░░   62.65 % 
+WSL                      6 hrs 44 mins       █████████░░░░░░░░░░░░░░░░   35.34 % 
+Windows                  23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 57 mins (82.36%)
+⏱ AI Coding Time: 10 hrs 17 mins (53.91%)
 
-✍️ 0 lines written by AI, 563 lines written by hand (0.0% AI-written)
+✍️ 28 lines written by AI, 12,035 lines written by hand (0.23% AI-written)
 
-🔤 3,793,620 Input Tokens, 635,159 Output Tokens
+🔤 4,610,350 Input Tokens, 817,539 Output Tokens
 
-💵 $150.60 Estimated AI Cost This Week
+💵 $161.84 Estimated AI Cost This Week
 
-🧠 58 AI Sessions, 242 AI Prompts
+🧠 69 AI Sessions, 270 AI Prompts
 
-Tencent Hy               0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Tencent Hy               28 lines            █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 230 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.23% of written lines came from AI
+📝 Concise Prompter — average 306 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 99.83% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -366,7 +368,7 @@ HCL                      2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on Wednesday, 16/12/26 at 06:32 PM UTC
+ Last Updated on Thursday, 17/12/26 at 01:13 AM UTC
 <!--END_SECTION:waka-->
 
 <hr>

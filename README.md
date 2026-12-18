@@ -298,7 +298,7 @@
 <!-- WakaTime Readme Stats: https://github.com/anmol098/waka-readme-stats -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-248%20hrs%206%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-248%20hrs%2048%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -306,53 +306,54 @@
 🕑︎ Time Zone: Asia/Bangkok
 
 💬 Programming Languages: 
-YAML                     11 hrs 42 mins      ███████████░░░░░░░░░░░░░░   43.80 % 
-Markdown                 7 hrs 31 mins       ███████░░░░░░░░░░░░░░░░░░   28.16 % 
-Bash                     2 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-Terraform                1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 % 
-Other                    48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
+YAML                     14 hrs 36 mins      ██████████░░░░░░░░░░░░░░░   41.27 % 
+Markdown                 11 hrs 12 mins      ████████░░░░░░░░░░░░░░░░░   31.68 % 
+Bash                     3 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.29 % 
+Terraform                1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
+Other                    48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
 
 🔥 Editors: 
-Neovim                   17 hrs 22 mins      ████████████████░░░░░░░░░   65.03 % 
-Opencode Cli             5 hrs 38 mins       █████░░░░░░░░░░░░░░░░░░░░   21.09 % 
-Obsidian                 2 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
-OpenCode                 1 hr 27 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+Neovim                   22 hrs 54 mins      ████████████████░░░░░░░░░   64.75 % 
+Opencode Cli             6 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
+Obsidian                 4 hrs 32 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
+OpenCode                 1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
+VS Code                  15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
 
 🐱‍💻 Projects: 
-homelab                  9 hrs 4 mins        ████████░░░░░░░░░░░░░░░░░   33.93 % 
-Deployment-main          6 hrs 42 mins       ██████░░░░░░░░░░░░░░░░░░░   25.07 % 
-note                     2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
-dcmp-terraform           2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.71 % 
-mastercookvn             57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 % 
+Deployment-main          11 hrs 7 mins       ████████░░░░░░░░░░░░░░░░░   31.45 % 
+homelab                  9 hrs 59 mins       ███████░░░░░░░░░░░░░░░░░░   28.23 % 
+note                     4 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
+dcmp-terraform           2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
+dmc                      1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
 
 💻 Operating System: 
-WSL                      12 hrs 39 mins      ████████████░░░░░░░░░░░░░   47.35 % 
-Linux                    11 hrs 57 mins      ███████████░░░░░░░░░░░░░░   44.73 % 
-Windows                  2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
+WSL                      17 hrs 59 mins      █████████████░░░░░░░░░░░░   50.82 % 
+Linux                    12 hrs 59 mins      █████████░░░░░░░░░░░░░░░░   36.73 % 
+Windows                  4 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 30 mins (39.3%)
+⏱ AI Coding Time: 11 hrs 13 mins (31.7%)
 
-✍️ 28 lines written by AI, 12,540 lines written by hand (0.22% AI-written)
+✍️ 28 lines written by AI, 13,665 lines written by hand (0.2% AI-written)
 
-🔤 4,713,841 Input Tokens, 837,336 Output Tokens
+🔤 4,951,275 Input Tokens, 870,153 Output Tokens
 
-💵 $171.23 Estimated AI Cost This Week
+💵 $171.93 Estimated AI Cost This Week
 
-🧠 70 AI Sessions, 272 AI Prompts
+🧠 75 AI Sessions, 289 AI Prompts
 
 Tencent Hy               28 lines            █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.22% of written lines came from AI
-📝 Concise Prompter — average 304 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.2% of written lines came from AI
+📝 Concise Prompter — average 299 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 99.83% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 99.84% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -368,7 +369,7 @@ HCL                      2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on Friday, 18/12/26 at 02:31 PM UTC
+ Last Updated on Friday, 18/12/26 at 11:14 PM UTC
 <!--END_SECTION:waka-->
 
 <hr>

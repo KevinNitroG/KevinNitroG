@@ -360,17 +360,17 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               25 repos            ██████░░░░░░░░░░░░░░░░░░░   22.32 % 
-Python                   15 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.39 % 
-JavaScript               9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
-HTML                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 % 
-Astro                    2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+Python                   15 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
+Shell                    13 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
+JavaScript               9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.96 % 
+HTML                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
+Astro                    2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
 ```
 
 
 
 
- Last Updated on Saturday, 19/12/26 at 10:39 PM UTC
+ Last Updated on Sunday, 20/12/26 at 01:57 PM UTC
 <!--END_SECTION:waka-->
 
 <hr>

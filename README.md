@@ -356,17 +356,17 @@ GPT                      0 lines             ░░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
+TypeScript               26 repos            ██████░░░░░░░░░░░░░░░░░░░   23.01 % 
 Python                   15 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
 Shell                    13 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
 JavaScript               9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.96 % 
 Typst                    3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
-Astro                    2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
 ```
 
 
 
 
- Last Updated on Saturday, 02/01/27 at 01:00 AM UTC
+ Last Updated on Saturday, 02/01/27 at 02:57 PM UTC
 <!--END_SECTION:waka-->
 
 <hr>
